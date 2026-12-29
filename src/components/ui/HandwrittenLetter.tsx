@@ -6,37 +6,25 @@ import { useRouter } from "next/navigation";
 import styles from "./HandwrittenLetter.module.css";
 
 /* ── Default letter text ─────────────────────────────────── */
-const DEFAULT_LETTER = `Hi Mouni 🤍...
+const DEFAULT_LETTER = `Happy Birthday, Astha ❤️🎂
 
-Firstly, thanks for everything. Nenu konchem boring, introvert type... ekkuva mandi tho easy ga mingle avvanu, naa feelings kuda proper ga express cheyyalenu 😅. Kaani nenu ala unna kuda, nuvvu naatho matladav. Sometimes, I genuinely felt like maybe I'm something special to you.
+Sochta hoon toh hasi aati hai, baat shuru hui thi ek fake ID se. Tab kya pata tha ki "Avantika" ke chakkar mein mujhe Astha mil jayegi 😂
 
-Ee madhya nuvvu chaala gurthosthunnav. Em special reason kuda ledu... just ala, random ga edho oka time lo mana conversations gurthosthayi. Mana daggara unna aa small moments anni miss avuthunna.
+Pehle dosti hui, phir 26 November ko maine himmat karke propose kiya, aur madam ne mana kar diya. Bura toh laga tha, par achha hai na tumne baat karna band nahi kiya, aur na maine. Phir 31 December ko tumne apne dil ki baat bol di. Mere liye toh naya saal usse achhe tareeke se shuru ho hi nahi sakta tha.
 
-Bangalore lo manam ala walks ki vellam kadha... nuvvu, nenu ala walk chesthu edho random topics maatladukunevallam. Honestly, adi naaku chaala special 🌃. Appudu avi normal moments la anipinchayi, but ippudu gurthu cheskunte chaala baaga anipisthundi.
+Aur dekho, ek saal ho bhi gaya. Itni baatein, itne games, itni bakwaas... pata nahi kab tumse baat karna meri aadat ban gaya.
 
-Starting lo manam daily maatladukunevallam kadha... aa phase kuda chaala miss avuthunna.
+Aaj tumhara din hai, toh bas khush raho. Jo bhi tumne socha hai, sab poora ho, aur main wahan rahoon dekhne ke liye.
 
-And one more thing... nenu ninnu chaala saarlu ibbandhi pettanu. Daaniki really sorry 🙃. Ninnu hurt cheyyalani or ibbandhi pettalani eppudu intention kaadu. Konni sarlu naa feelings ni ela handle cheyyalo, ela cheppalo naake teliyaka ala jarigipoyindi.
+Aur sudharne ki zarurat nahi hai. Thodi pagal, thodi cute, jaisi ho waisi hi achhi ho.
 
-Nen ninnu ignore chesthunna ani eppudu anukoku. Konni sarlu nene silent aipotha, anthe.
-
-Honestly, I always wanted to be with you. Kaani life lo konni things mana control lo undavu kadha.
-
-Nuvvu naa life lo eppatiki naa little Delulu ❤️ laane untav 😅.
-Konni people ni mana life lo kaligi undakapoyina, mana mind lo special place lo unchukuntam kadha. 🤍
-
-Nuvvu eppudu ilane chinna pillala allari chesthu, happy ga undu 😂. And please, ninnu nuvvu eppudu restrict cheskoku. Neeku nachinattu undu, neeku nachina things cheyyi.
-
-Mana madhya em jarigina, manam kalisi spend chesina aa small moments naaku eppudu special gaane untayi.
-
-Take care, Mouni. 🤍
-Always be happy.`;
+Happy Birthday, meri favourite. Aur happy one year to us. I love you ❤️`;
 
 /* ── Polaroid data ───────────────────────────────────────── */
 const PHOTOS = [
-  { src: "/photos/file_0000000022a071faa1310622e4732cd2.png", caption: "Our memories 💕", rot: -4 },
-  { src: "/photos/SAVE_20260311_174458.jpg", caption: "Together always ❤️", rot: 3 },
-  { src: "/photos/IMG_20260307_204136.jpg", caption: "Night vibes 🌙", rot: -2 },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 4.50.35 PM.jpeg", caption: "Our memories 💕", rot: -4 },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 4.50.38 PM.jpeg", caption: "Together always ❤️", rot: 3 },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 2.33.38 AM.jpeg", caption: "Night vibes 🌙", rot: -2 },
 ];
 
 const TYPEWRITER_SPEED = 22; // ms per character
@@ -96,14 +84,15 @@ export default function HandwrittenLetter() {
   /* ── Typewriter effect ─────────────────────────────────── */
   const startTypewriter = useCallback((src: string) => {
     if (intervalRef.current) clearInterval(intervalRef.current);
+    const chars = Array.from(src);
     indexRef.current = 0;
     setText("");
     setDone(false);
 
     intervalRef.current = setInterval(() => {
       indexRef.current += 1;
-      setText(src.slice(0, indexRef.current));
-      if (indexRef.current >= src.length) {
+      setText(chars.slice(0, indexRef.current).join(""));
+      if (indexRef.current >= chars.length) {
         clearInterval(intervalRef.current!);
         setDone(true);
       }
@@ -206,8 +195,9 @@ export default function HandwrittenLetter() {
 
         {/* ── Signature ── */}
         <div className={styles.signatureBlock}>
-          <span className={styles.signatureYours}>Yours</span>
-          <span className={styles.signatureName}>Roopendra</span>
+          <span className={styles.signatureName}>Just for you, Astha</span>
+          <span className={styles.signatureYours}>Yours,</span>
+          <span className={styles.signatureName}>Harsh</span>
         </div>
 
         {/* ── Continue button — goes to song first ── */}

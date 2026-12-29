@@ -3,7 +3,7 @@
 ## 1. Project Overview
 - **Project**: `surprise-website` (Next.js 16 App Router, React 19, TypeScript, Framer Motion, GSAP, Tailwind CSS v4 + CSS Modules)
 - **Root Directory**: `f:\Bithday_Wishes\surprise-website`
-- **Occasion & Personalization**: A romantic, interactive birthday surprise website crafted by **Roopendra** for **Mouni** (*"little Delulu"*), celebrating their special memories (Bangalore night walks, daily talks, shared moments).
+- **Occasion & Personalization**: A romantic, interactive birthday surprise website crafted by **Harsh** for **Mouni** (*"little Delulu"*), celebrating their special memories (Bangalore night walks, daily talks, shared moments).
 - **Visual Design System**:
   - **Palette** (`src/styles/tokens.css`): Pastel pink (`#fff5f9`, `#f97bb8`, `#e91e78`), rose (`#ff9cbd`, `#f94282`), lavender (`#ddd1ff`, `#a98eff`), warm peach/gold (`#fff3e8`, `#ffb870`, `#ffe066`).
   - **Surfaces**: Frosted glassmorphism (`rgba(255, 255, 255, 0.55)`, `backdrop-filter: blur(20px)`, pink-tinted borders & glows).
@@ -21,7 +21,7 @@
 3. `/surprise` (`src/app/surprise/page.tsx`) — **Playful Yes/No**: `YesNoCard.tsx` with dodging NO button, growing YES button, puppy reactions, and heart burst.
 4. `/reveal` (`src/app/reveal/page.tsx`) — **GSAP Loading Screen**: Swinging puppy (`PuppySwing`), rotating cute messages, animated progress bar.
 5. `/envelope` (`src/app/envelope/page.tsx`) — **3D Wax-Seal Envelope**: Interactive envelope opening with 3D flap, wax seal break, sparkles, and confetti.
-6. `/letter` (`src/app/letter/page.tsx`) — **Handwritten Letter**: `HandwrittenLetter.tsx` featuring Roopendra's typewriter letter to Mouni, 3 taped Polaroids, and signature.
+6. `/letter` (`src/app/letter/page.tsx`) — **Handwritten Letter**: `HandwrittenLetter.tsx` featuring Harsh's typewriter letter to Mouni, 3 taped Polaroids, and signature.
 7. **`/break-time`** (`src/app/break-time/page.tsx`) — **Interactive Cartoon Break Time**: Appears right after she reads the letter via a sudden pop-up modal. Features 3 continuous, interactive animated cartoon date scenes before continuing to the gift. Scenes: 🛕 Temple Date (Narasimha Swami Temple pradakshana, he in white veshti/pancha, she in saree), 🍜 Pani Puri Date (he feeds her pani puri at a street stall), 🌙 Something Else / Moonlit Night Walk (night walk → sit → lap scene with Continue to Gift button).
 8. `/gift` (`src/app/gift/page.tsx`) — **3D Gift Box**: Animated unwrapping with bow spin-off, lid pop, particle burst, and confetti.
 9. `/memory-theater` (`src/app/memory-theater/page.tsx`) — **Memory Theater**: Sequential video player (`Video1.mp4`–`Video4.mp4`) that pauses `window.__musicPlayer` during playback.
@@ -35,7 +35,7 @@
 
 Based on the chibi anime couple reference style:
 - **Art Style**: Soft, cute chibi/anime proportions (~2.5 heads tall), warm dark espresso-brown outlines (`#361f1a`), warm peach skin with rosy oval blush cheeks, sparkling anime eyes / happy curved `^ ^` eyes.
-- **Boy (Roopendra Chibi)**:
+- **Boy (Harsh Chibi)**:
   - Messy, fluffy dark espresso-brown/black anime hair with layered bangs.
   - Tailored **black suit blazer** over a **deep burgundy/maroon collared shirt**, black trousers, black belt with silver buckle, shiny black dress shoes.
 - **Girl (Mouni Chibi)**:
@@ -179,6 +179,7 @@ These must be actual animated scenes created inside the website, not videos or s
 
 - Global site background music (`window.__musicPlayer`) automatically pauses when a date scene starts and resumes when returning to the selection screen or navigating away.
 - Each scene uses a dedicated audio track in `public/music/` (with an automatic gentle Web Audio API melody fallback if the custom MP3 file has not been added yet):
-  - **Temple Date**: `/music/temple-date.mp3` — *"Thirege Thirugudu Gudi Chutti Thirigina (MAD)"*
-  - **Chocolate Date**: `/music/chocolate-date.mp3` — *"Cheerful Telugu Romantic Melody"*
-  - **Something Else (Romantic Lap)**: `/music/romantic-lap.mp3` — *"Soft Telugu Romantic Melody"*
+  - **Temple Date**: `/music/ishq-mubarak.mp3` — *"Ishq Mubarak"*
+  - **Pani Puri Date**: `/music/haareya.mp3` — *"Haareya"*
+  - **Late night terrace**: `/music/ishq-mubarak.mp3` or `/music/haareya.mp3` — listener picks one; they never play together
+  - **After the letter**: `/music/samjhawan.mp3` — *"Samjhawan"*

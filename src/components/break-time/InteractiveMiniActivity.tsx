@@ -155,10 +155,10 @@ export default function InteractiveMiniActivity({ type, onComplete }: MiniActivi
             className={styles.choicePill}
             onClick={() => {
               playSoftChime(660);
-              onComplete("Ohhh temple aa? 😂");
+              onComplete("ओह, मंदिर? 😂");
             }}
           >
-            &ldquo;Ohhh temple aa? 😂 Okay okay...&rdquo;
+            &ldquo;ओह, मंदिर? 😂 ठीक है, ठीक है...&rdquo;
           </button>
           <button
             type="button"

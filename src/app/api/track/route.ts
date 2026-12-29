@@ -2,7 +2,7 @@
  * POST /api/track
  *
  * Called silently when the site is first opened.
- * Sends an instant email notification to Roopendra.
+ * Sends an instant email notification to Harsh.
  *
  * Body: { page: string; ua: string; ref: string; }
  */
@@ -118,7 +118,7 @@ function buildHtml(opts: {
         <div style="font-size:2rem;margin-bottom:8px;">💕</div>
         <p style="margin:0;color:#fbcfe8;font-size:1rem;line-height:1.6;">
           She&apos;s reading your letter right now...<br>
-          <strong style="color:white;">Be ready, Roopendra! 🥺</strong>
+          <strong style="color:white;">Be ready, Harsh! 🥺</strong>
         </p>
       </div>
     </div>

@@ -287,6 +287,12 @@ export default function FeelingsPage() {
                 <p className={styles.successSub}>
                   Thank you for taking this journey with me.
                 </p>
+                <p className={styles.successTitle}>
+                  Happy Birthday, Astha! ❤️🎂
+                </p>
+                <p className={styles.successSub}>
+                  Hamari saari ladiyaan tumhe yaad rahein. Thank you for your love and kindness. ❤️
+                </p>
               </div>
             </motion.div>
           )}

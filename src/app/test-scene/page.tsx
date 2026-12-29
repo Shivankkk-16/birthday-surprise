@@ -26,7 +26,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "off-right",
     boyAnim: "walk-in", girlAnim: "hidden",
-    dialog: "Evening street lo walk chestunte... 🌆",
+    dialog: "शाम की सड़क पर टहलते-टहलते... 🌆",
     speaker: "narrator",
     bg: "/chibi/bg-pani.png",
     effect: "none", bgShift: 0,
@@ -37,7 +37,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "off-right",
     boyAnim: "idle", girlAnim: "hidden",
-    dialog: "Ee road lo anni saari walk chesam kada... 😊",
+    dialog: "इस सड़क पर हम कितनी बार चले हैं ना... 😊",
     speaker: "boy",
     bg: "/chibi/bg-pani.png",
     effect: "none", bgShift: 0,
@@ -48,7 +48,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "center-left", girlPos: "center-right",
     boyAnim: "idle", girlAnim: "walk-in",
-    dialog: "Ayyo!! PANI PURI!! Poda poda!! 😍🏃",
+    dialog: "अरे!! पानी पूरी!! चलो चलो!! 😍🏃",
     speaker: "girl",
     bg: "/chibi/bg-pani.png",
     effect: "sparkles", bgShift: -5,
@@ -59,7 +59,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "off-right",
     boyAnim: "idle", girlAnim: "excited",
-    dialog: "Wait wait wait— Nuvvu ila rush avutav 😨",
+    dialog: "रुको रुको रुको— तुम इतनी जल्दी क्यों भागने लगती हो 😨",
     speaker: "boy",
     bg: "/chibi/bg-pani.png",
     effect: "sparkles", bgShift: -5,
@@ -70,7 +70,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "right",
     boyAnim: "lean", girlAnim: "idle",
-    dialog: "Oka vishayam adugovanaa...? 😅",
+    dialog: "एक बात पूछूँ...? 😅",
     speaker: "boy",
     bg: "/chibi/bg-pani.png",
     effect: "hearts", bgShift: -8,
@@ -81,7 +81,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "right",
     boyAnim: "idle", girlAnim: "idle",
-    dialog: "Adugu adugu, cheppu! 😊",
+    dialog: "पूछो-पूछो, बोलो! 😊",
     speaker: "girl",
     bg: "/chibi/bg-pani.png",
     effect: "hearts", bgShift: -8,
@@ -92,7 +92,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "right",
     boyAnim: "lean", girlAnim: "idle",
-    dialog: "Nenu... ee puri nee naaku pedatana? 🥺",
+    dialog: "मैं... ये पूरी तुम्हें अपने हाथ से खिला दूँ? 🥺",
     speaker: "boy",
     bg: "/chibi/bg-pani.png",
     effect: "hearts", bgShift: -8,
@@ -103,7 +103,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "right",
     boyAnim: "idle", girlAnim: "excited",
-    dialog: "😳 ... okay fine!! Pedite pedu! 😂",
+    dialog: "😳 ... अच्छा ठीक है!! खिला दो! 😂",
     speaker: "girl",
     bg: "/chibi/bg-pani.png",
     effect: "hearts", bgShift: -8,
@@ -114,7 +114,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "center-left", girlPos: "center-right",
     boyAnim: "lean", girlAnim: "eat",
-    dialog: "He carefully holds the puri toward her... 💕",
+    dialog: "वो बहुत ध्यान से पूरी उसकी तरफ बढ़ाता है... 💕",
     speaker: "narrator",
     bg: "/chibi/bg-pani.png",
     effect: "hearts", bgShift: -12,
@@ -125,7 +125,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "center-left", girlPos: "center-right",
     boyAnim: "idle", girlAnim: "eat",
-    dialog: "Bagundaa? 😊",
+    dialog: "अच्छी लगी? 😊",
     speaker: "boy",
     bg: "/chibi/bg-pani.png",
     effect: "hearts", bgShift: -12,
@@ -136,7 +136,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "right",
     boyAnim: "laugh", girlAnim: "laugh",
-    dialog: "SOOO GOOD!! 🤩 Meeru chestey inka tasty ga untundi!!",
+    dialog: "बहुत ही ज़्यादा टेस्टी!! 🤩 तुम अपने हाथ से खिलाते हो तो और भी स्वादिष्ट लगती है!!",
     speaker: "girl",
     bg: "/chibi/bg-pani.png",
     effect: "sparkles", bgShift: -6,
@@ -147,7 +147,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "right",
     boyAnim: "laugh", girlAnim: "laugh",
-    dialog: "😂 Nuvvu ila untav ante naaku chaala istam! 💕",
+    dialog: "😂 जब तुम ऐसे खुश होती हो ना, तो मुझे बहुत अच्छा लगता है! 💕",
     speaker: "boy",
     bg: "/chibi/bg-pani.png",
     effect: "hearts", bgShift: -6,
@@ -158,7 +158,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "right",
     boyAnim: "idle", girlAnim: "excited",
-    dialog: "Enti anta?! 😏 Cheppu cheppu!!",
+    dialog: "क्या मतलब?! 😏 बोलो बोलो!!",
     speaker: "girl",
     bg: "/chibi/bg-pani.png",
     effect: "hearts", bgShift: -6,
@@ -169,7 +169,7 @@ const BEATS: Beat[] = [
     girlImg: null,
     boyPos: "left", girlPos: "right",
     boyAnim: "idle", girlAnim: "idle",
-    dialog: "... Malli radam idhey stall ki 😊",
+    dialog: "... फिर आएँगे इसी स्टॉल पर 😊",
     speaker: "boy",
     bg: "/chibi/bg-pani.png",
     effect: "hearts", bgShift: -6,
@@ -189,17 +189,21 @@ export default function TestScene() {
   const particleRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const current = BEATS[beat];
 
-  /* ── Typewriter ── */
+  /* ── Typewriter (grapheme-safe for Hindi Devanagari & emojis) ── */
   useEffect(() => {
     if (typingRef.current) clearInterval(typingRef.current);
     setDisplayText("");
     setTyping(true);
     let i = 0;
     const text = current.dialog;
+    const chars =
+      typeof Intl !== "undefined" && "Segmenter" in Intl
+        ? Array.from(new Intl.Segmenter("hi", { granularity: "grapheme" }).segment(text), (s) => s.segment)
+        : Array.from(text);
     typingRef.current = setInterval(() => {
       i++;
-      setDisplayText(text.slice(0, i));
-      if (i >= text.length) {
+      setDisplayText(chars.slice(0, i).join(""));
+      if (i >= chars.length) {
         clearInterval(typingRef.current!);
         setTyping(false);
       }
@@ -500,7 +504,7 @@ export default function TestScene() {
                     ),
                   }}
                 >
-                  {current.speaker === "boy" ? "Roopendra 💙" : "Mouni 💕"}
+                  {current.speaker === "boy" ? "Harsh 💙" : "Astha 💕"}
                 </motion.div>
               )}
 

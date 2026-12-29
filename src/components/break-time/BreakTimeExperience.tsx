@@ -29,67 +29,61 @@ interface Beat {
    STORIES
    ════════════════════════════════════════════════════════ */
 const TEMPLE: Beat[] = [
-  { img:"/chibi/temple-walking.png",       bg:"/chibi/bg-temple.png", speaker:"narrator", effect:"petals",   charPos:"center", charAnim:"enter-left",  bgShift:0,   dialog:"Narasimha Swami Temple... golden sunset, petals drifting everywhere 🌸" },
-  { img:"/chibi/temple-walking.png",       bg:"/chibi/bg-temple.png", speaker:"boy",      effect:"petals",   charPos:"left",   charAnim:"idle",        bgShift:-4,  dialog:"Ee temple chaala peaceful ga undi kada... 😊" },
-  { img:"/chibi/temple-walking.png",       bg:"/chibi/bg-temple.png", speaker:"girl",     effect:"petals",   charPos:"left",   charAnim:"bounce",      bgShift:-4,  dialog:"Avunu! Nenu ikkade chinna chinna diyas petti prayer chestha! 🪔", activity:"temple_diyas" },
-  { img:"/chibi/temple-pillar.png",        bg:"/chibi/bg-temple.png", speaker:"narrator", effect:"hearts",   charPos:"center", charAnim:"enter-right", bgShift:-8,  dialog:"Walking around the temple together... he quietly keeps looking at her 💕" },
+  { img:"/chibi/temple-walking.png",       bg:"/chibi/bg-temple.png", speaker:"narrator", effect:"petals",   charPos:"center", charAnim:"enter-left",  bgShift:0,   dialog:"नरसिम्हा स्वामी मंदिर... सुनहरी शाम, और चारों तरफ हवा में उड़ती फूलों की पंखुड़ियाँ 🌸" },
+  { img:"/chibi/temple-walking.png",       bg:"/chibi/bg-temple.png", speaker:"boy",      effect:"petals",   charPos:"left",   charAnim:"idle",        bgShift:-4,  dialog:"ये मंदिर कितना शांत है ना... 😊" },
+  { img:"/chibi/temple-walking.png",       bg:"/chibi/bg-temple.png", speaker:"girl",     effect:"petals",   charPos:"left",   charAnim:"bounce",      bgShift:-4,  dialog:"हाँ! मैं यहीं छोटे-छोटे दीये जलाकर प्रार्थना करूँगी! 🪔", activity:"temple_diyas" },
+  { img:"/chibi/temple-pillar.png",        bg:"/chibi/bg-temple.png", speaker:"narrator", effect:"hearts",   charPos:"center", charAnim:"enter-right", bgShift:-8,  dialog:"मंदिर के चारों तरफ साथ चलते हुए... वो चुपचाप बस उसे ही देखे जा रहा था 💕" },
   { img:"/chibi/temple-pillar.png",        bg:"/chibi/bg-temple.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"idle",        bgShift:-8,  dialog:"..." },
-  { img:"/chibi/temple-pillar.png",        bg:"/chibi/bg-temple.png", speaker:"girl",     effect:"hearts",   charPos:"left",   charAnim:"bounce",      bgShift:-8,  dialog:"Enti? Ala chustunnav? 😏", activity:"temple_reply" },
-  { img:"/chibi/temple-pillar.png",        bg:"/chibi/bg-temple.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"lean",        bgShift:-8,  dialog:"Na... nothing! Just... temple chala beautiful ga undi 😅" },
-  { img:"/chibi/temple-pillar.png",        bg:"/chibi/bg-temple.png", speaker:"girl",     effect:"hearts",   charPos:"left",   charAnim:"laugh",       bgShift:-8,  dialog:"Ohh temple aa? 😂 Okay okay..." },
-  { img:"/chibi/temple-holding-hands.png", bg:"/chibi/bg-temple.png", speaker:"narrator", effect:"petals",   charPos:"center", charAnim:"enter-left",  bgShift:-12, dialog:"Completing the pradakshana... he gently holds her hand without saying a word 🌸" },
+  { img:"/chibi/temple-pillar.png",        bg:"/chibi/bg-temple.png", speaker:"girl",     effect:"hearts",   charPos:"left",   charAnim:"bounce",      bgShift:-8,  dialog:"क्या हुआ? ऐसे क्यों देख रहे हो? 😏", activity:"temple_reply" },
+  { img:"/chibi/temple-pillar.png",        bg:"/chibi/bg-temple.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"lean",        bgShift:-8,  dialog:"अरे... कुछ नहीं! बस... मंदिर बहुत खूबसूरत लग रहा है 😅" },
+  { img:"/chibi/temple-pillar.png",        bg:"/chibi/bg-temple.png", speaker:"girl",     effect:"hearts",   charPos:"left",   charAnim:"laugh",       bgShift:-8,  dialog:"ओह, मंदिर? 😂 ठीक है, ठीक है..." },
+  { img:"/chibi/temple-holding-hands.png", bg:"/chibi/bg-temple.png", speaker:"narrator", effect:"petals",   charPos:"center", charAnim:"enter-left",  bgShift:-12, dialog:"परिक्रमा पूरी करते हुए... उसने बिना कुछ कहे धीरे से उसका हाथ थाम लिया 🌸" },
   { img:"/chibi/temple-holding-hands.png", bg:"/chibi/bg-temple.png", speaker:"girl",     effect:"petals",   charPos:"center", charAnim:"idle",        bgShift:-12, dialog:"😊 ✨" },
-  { img:"/chibi/temple-holding-hands.png", bg:"/chibi/bg-temple.png", speaker:"boy",      effect:"hearts",   charPos:"center", charAnim:"idle",        bgShift:-12, dialog:"Malli vellali ikkade... oka roju 🙏" },
-  { img:"/chibi/temple-holding-hands.png", bg:"/chibi/bg-temple.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"bounce",      bgShift:-12, dialog:"Tappakunda 💕", showVoucher:true },
+  { img:"/chibi/temple-holding-hands.png", bg:"/chibi/bg-temple.png", speaker:"boy",      effect:"hearts",   charPos:"center", charAnim:"idle",        bgShift:-12, dialog:"फिर आएँगे यहाँ... एक दिन 🙏" },
+  { img:"/chibi/temple-holding-hands.png", bg:"/chibi/bg-temple.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"bounce",      bgShift:-12, dialog:"ज़रूर 💕", showVoucher:true },
 ];
 
 const PANI: Beat[] = [
-  { img:"/chibi/pani-arriving.png",  bg:"/chibi/bg-pani.png", speaker:"narrator", effect:"none",     charPos:"left",   charAnim:"enter-left",  bgShift:0,   dialog:"Evening street lo walk chestunte... 🌆" },
-  { img:"/chibi/pani-arriving.png",  bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"none",     charPos:"left",   charAnim:"idle",        bgShift:0,   dialog:"Ee road lo anni saari walk chesam... ivi anni memories 😊" },
-  { img:"/chibi/pani-arriving.png",  bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"sparkles", charPos:"center", charAnim:"bounce",      bgShift:-5,  dialog:"AYYO!! PANI PURI STALL!! Poda poda!! 😍🏃" },
-  { img:"/chibi/pani-arriving.png",  bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"sparkles", charPos:"left",   charAnim:"idle",        bgShift:-5,  dialog:"Wait wait— Nuvvu ila rush avutav 😨", activity:"pani_maker" },
-  { img:"/chibi/pani-asking.png",    bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"lean",        bgShift:-8,  dialog:"Oka vishayam adugovanaa...? 😅" },
-  { img:"/chibi/pani-asking.png",    bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"hearts",   charPos:"left",   charAnim:"idle",        bgShift:-8,  dialog:"Adugu adugu, cheppu! 😊" },
-  { img:"/chibi/pani-asking.png",    bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"lean",        bgShift:-8,  dialog:"Nenu... ee puri nee naaku pedathanaa? 🥺" },
-  { img:"/chibi/pani-asking.png",    bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"bounce",      bgShift:-8,  dialog:"😳 ... okay fine!! Pedite pedu! 😂", activity:"pani_bite" },
-  { img:"/chibi/pani-feeding.png",   bg:"/chibi/bg-pani.png", speaker:"narrator", effect:"hearts",   charPos:"center", charAnim:"enter-right", bgShift:-12, dialog:"He carefully holds the puri toward her... both blushing 💕" },
-  { img:"/chibi/pani-feeding.png",   bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"center", charAnim:"lean",        bgShift:-12, dialog:"Bagundaa? 😊" },
-  { img:"/chibi/pani-reaction.png",  bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"sparkles", charPos:"center", charAnim:"bounce",      bgShift:-6,  dialog:"SOOO GOOD!! 🤩 Meeru chestey inka tasty ga untundi!!" },
-  { img:"/chibi/pani-reaction.png",  bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"laugh",       bgShift:-6,  dialog:"😂 Nuvvu ila untav ante naaku chaala ishtam! 💕" },
-  { img:"/chibi/pani-reaction.png",  bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"bounce",      bgShift:-6,  dialog:"Enti anta?! 😏 Cheppu cheppu!!" },
-  { img:"/chibi/pani-reaction.png",  bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"idle",        bgShift:-6,  dialog:"... Malli vellali ikkade 😊", showVoucher:true },
+  { img:"/chibi/pani-arriving.png",  bg:"/chibi/bg-pani.png", speaker:"narrator", effect:"none",     charPos:"left",   charAnim:"enter-left",  bgShift:0,   dialog:"शाम की सड़क पर टहलते-टहलते... 🌆" },
+  { img:"/chibi/pani-arriving.png",  bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"none",     charPos:"left",   charAnim:"idle",        bgShift:0,   dialog:"इस सड़क पर हम कितनी बार चले हैं... कितनी सारी यादें जुड़ी हैं 😊" },
+  { img:"/chibi/pani-arriving.png",  bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"sparkles", charPos:"center", charAnim:"bounce",      bgShift:-5,  dialog:"अरे!! पानी पूरी वाला!! चलो चलो!! 😍🏃" },
+  { img:"/chibi/pani-arriving.png",  bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"sparkles", charPos:"left",   charAnim:"idle",        bgShift:-5,  dialog:"अरे रुको रुको— तुम इतनी जल्दी क्यों भागने लगती हो 😨", activity:"pani_maker" },
+  { img:"/chibi/pani-asking.png",    bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"lean",        bgShift:-8,  dialog:"एक बात पूछूँ...? 😅" },
+  { img:"/chibi/pani-asking.png",    bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"hearts",   charPos:"left",   charAnim:"idle",        bgShift:-8,  dialog:"पूछो-पूछो, बोलो! 😊" },
+  { img:"/chibi/pani-asking.png",    bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"lean",        bgShift:-8,  dialog:"मैं... ये पूरी तुम्हें अपने हाथ से खिला दूँ? 🥺" },
+  { img:"/chibi/pani-asking.png",    bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"bounce",      bgShift:-8,  dialog:"😳 ... अच्छा ठीक है!! खिला दो! 😂", activity:"pani_bite" },
+  { img:"/chibi/pani-feeding.png",   bg:"/chibi/bg-pani.png", speaker:"narrator", effect:"hearts",   charPos:"center", charAnim:"enter-right", bgShift:-12, dialog:"वो बहुत ध्यान से पूरी उसकी तरफ बढ़ाता है... दोनों शरमाकर मुस्कुरा रहे थे 💕" },
+  { img:"/chibi/pani-feeding.png",   bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"center", charAnim:"lean",        bgShift:-12, dialog:"अच्छी लगी? 😊" },
+  { img:"/chibi/pani-reaction.png",  bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"sparkles", charPos:"center", charAnim:"bounce",      bgShift:-6,  dialog:"बहुत ही ज़्यादा टेस्टी!! 🤩 तुम अपने हाथ से खिलाते हो तो और भी स्वादिष्ट लगती है!!" },
+  { img:"/chibi/pani-reaction.png",  bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"laugh",       bgShift:-6,  dialog:"😂 जब तुम ऐसे खुश होती हो ना, तो मुझे बहुत अच्छा लगता है! 💕" },
+  { img:"/chibi/pani-reaction.png",  bg:"/chibi/bg-pani.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"bounce",      bgShift:-6,  dialog:"क्या मतलब?! 😏 बोलो बोलो!!" },
+  { img:"/chibi/pani-reaction.png",  bg:"/chibi/bg-pani.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"idle",        bgShift:-6,  dialog:"... फिर आएँगे यहीं 😊", showVoucher:true },
 ];
 
 const TERRACE: Beat[] = [
-  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"narrator", effect:"stars",    charPos:"center", charAnim:"enter-left",  bgShift:0,   dialog:"Late night terrace... city lights below, full moon above 🌙" },
-  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"stars",    charPos:"right",  charAnim:"idle",        bgShift:0,   dialog:"Ee moon today chala beautiful ga undi! ✨" },
-  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"stars",    charPos:"left",   charAnim:"idle",        bgShift:0,   dialog:"Avunu... 😊" },
-  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"stars",    charPos:"right",  charAnim:"idle",        bgShift:0,   dialog:"Meeru emi alochistunnaru? So silent ga unnaru 🤔" },
-  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"lean",        bgShift:-4,  dialog:"Ee scene forget avvadam kashtam ani chustunna 😊", activity:"terrace_stars" },
-  { img:"/chibi/terrace-laughing.png", bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"sparkles", charPos:"center", charAnim:"enter-right", bgShift:-6,  dialog:"College lo first time nuvvu ila navvutav ante... naaku chala mundhu matladesevadini 😄" },
-  { img:"/chibi/terrace-laughing.png", bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"sparkles", charPos:"right",  charAnim:"bounce",      bgShift:-6,  dialog:"STOP!! 😂😂 Ila untava neeku!!" },
-  { img:"/chibi/terrace-laughing.png", bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"sparkles", charPos:"left",   charAnim:"laugh",       bgShift:-6,  dialog:"Serious ga cheptunna 😂" },
-  { img:"/chibi/terrace-laughing.png", bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"idle",        bgShift:-4,  dialog:"Ila eppudu navvutunte... 💕" },
-  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"narrator", effect:"stars",    charPos:"center", charAnim:"enter-left",  bgShift:-8,  dialog:"A long peaceful silence... just the two of them and the moon 🌙" },
-  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"narrator", effect:"hearts",   charPos:"center", charAnim:"enter-left",  bgShift:-10, dialog:"He slowly rests his head on her lap... without a word 🥺" },
-  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"idle",        bgShift:-10, dialog:"Paaduko... 😊" },
-  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"hearts",   charPos:"center", charAnim:"idle",        bgShift:-10, dialog:"Nuvvu naa hair stroke cheyyadam... best feeling undi 🥺", activity:"terrace_stroke" },
-  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"idle",        bgShift:-10, dialog:"Paaduko maa introvert... 💕" },
-  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"narrator", effect:"stars",    charPos:"center", charAnim:"idle",        bgShift:-10, dialog:"Under the moonlight... this moment is forever 🌙💕", showVoucher:true },
+  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"narrator", effect:"stars",    charPos:"center", charAnim:"enter-left",  bgShift:0,   dialog:"देर रात की छत... नीचे जगमगाता शहर, ऊपर पूरा चाँद 🌙" },
+  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"stars",    charPos:"right",  charAnim:"idle",        bgShift:0,   dialog:"आज चाँद कितना खूबसूरत लग रहा है ना! ✨" },
+  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"stars",    charPos:"left",   charAnim:"idle",        bgShift:0,   dialog:"हाँ... 😊" },
+  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"stars",    charPos:"right",  charAnim:"idle",        bgShift:0,   dialog:"क्या सोच रहे हो? इतने चुपचाप क्यों हो? 🤔" },
+  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"lean",        bgShift:-4,  dialog:"बस सोच रहा हूँ कि ये पल कभी भूल नहीं पाऊँगा 😊", activity:"terrace_stars" },
+  { img:"/chibi/terrace-laughing.png", bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"sparkles", charPos:"center", charAnim:"enter-right", bgShift:-6,  dialog:"कॉलेज में पहली बार ही पता होता ना कि तुम इतनी प्यारी हँसती हो... तो बहुत पहले ही बात कर लेता 😄" },
+  { img:"/chibi/terrace-laughing.png", bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"sparkles", charPos:"right",  charAnim:"bounce",      bgShift:-6,  dialog:"बस करो!! 😂😂 तुम भी ना, कुछ भी कहते हो!!" },
+  { img:"/chibi/terrace-laughing.png", bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"sparkles", charPos:"left",   charAnim:"laugh",       bgShift:-6,  dialog:"सच्ची कह रहा हूँ 😂" },
+  { img:"/chibi/terrace-laughing.png", bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"hearts",   charPos:"left",   charAnim:"idle",        bgShift:-4,  dialog:"ऐसे ही हमेशा हँसती रहा करो... 💕" },
+  { img:"/chibi/terrace-sitting.png",  bg:"/chibi/bg-terrace.png", speaker:"narrator", effect:"stars",    charPos:"center", charAnim:"enter-left",  bgShift:-8,  dialog:"एक लंबी, सुकून भरी खामोशी... बस वो दोनों और ऊपर चाँद 🌙" },
+  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"narrator", effect:"hearts",   charPos:"center", charAnim:"enter-left",  bgShift:-10, dialog:"उसने बिना कुछ कहे धीरे से अपना सिर उसकी गोद में रख लिया... 🥺" },
+  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"idle",        bgShift:-10, dialog:"सो जाओ... 😊" },
+  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"boy",      effect:"hearts",   charPos:"center", charAnim:"idle",        bgShift:-10, dialog:"जब तुम मेरे बालों में हाथ फेरती हो ना... दुनिया का सबसे अच्छा एहसास होता है 🥺", activity:"terrace_stroke" },
+  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"girl",     effect:"hearts",   charPos:"center", charAnim:"idle",        bgShift:-10, dialog:"सो जाओ मेरे इंट्रोवर्ट... 💕" },
+  { img:"/chibi/terrace-lap.png",      bg:"/chibi/bg-terrace.png", speaker:"narrator", effect:"stars",    charPos:"center", charAnim:"idle",        bgShift:-10, dialog:"चाँदनी रात के तले... ये पल हमेशा के लिए है 🌙💕", showVoucher:true },
 ];
 
 const STORIES: Record<SceneId, Beat[]> = { temple: TEMPLE, pani: PANI, terrace: TERRACE };
 
-const MUSIC: Record<SceneId, string> = {
-  temple:  "/music/temple-date.mp3",
-  pani:    "/music/pani-puri-date.mp3",
-  terrace: "/music/terrace-night.mp3",
-};
-
-const MUSIC_TITLES: Record<SceneId, string> = {
-  temple:  "🎵 Thirege Thirugudu — MAD",
-  pani:    "🎵 Nee Naa Nani Nani",
-  terrace: "🎵 Ee Hrudayam Okkasaari — Rang De",
+const SCENE_TRACKS: Record<SceneId, { src: string; title: string; shortLabel: string }[]> = {
+  temple:  [{ src: "/music/aaj-se-teri.mpeg", title: "🎵 Aaj Se Teri", shortLabel: "Aaj Se Teri" }],
+  pani:    [{ src: "/music/aaj-se-teri.mpeg", title: "🎵 Aaj Se Teri", shortLabel: "Aaj Se Teri" }],
+  terrace: [{ src: "/music/aaj-se-teri.mpeg", title: "🎵 Aaj Se Teri", shortLabel: "Aaj Se Teri" }],
 };
 
 const VOUCHERS: Record<SceneId, VoucherConfig> = {
@@ -136,38 +130,86 @@ const SCENE_INFO = [
 /* ════════════════════════════════════════════════════════
    MUSIC HOOK
    ════════════════════════════════════════════════════════ */
-function useSceneAudio(src: string) {
+function useSceneAudio(src: string, owner = "break-time-scene") {
   const ref = useRef<HTMLAudioElement | null>(null);
-  const [playing, setPlaying] = useState(false);
+  const [playingSrc, setPlayingSrc] = useState<string | null>(null);
+  const [errorSrc, setErrorSrc] = useState<string | null>(null);
   const [muted, setMuted] = useState(false);
   const [vol, setVol] = useState(0.6);
 
   useEffect(() => {
-    window.__musicPlayer?.pause();
+    window.__musicPlayer?.pause(owner);
     const audio = new Audio(src);
-    audio.loop = true;
-    audio.volume = vol;
+    audio.loop = false;
+    audio.volume = muted ? 0 : vol;
     ref.current = audio;
-    audio.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+
+    const handleError = () => {
+      setPlayingSrc(null);
+      setErrorSrc(src);
+      window.__musicPlayer?.resume(owner);
+    };
+    const handlePlay = () => {
+      window.__musicPlayer?.pause(owner);
+      setPlayingSrc(src);
+      setErrorSrc(null);
+    };
+    const handlePause = () => {
+      setPlayingSrc((prev) => (prev === src ? null : prev));
+    };
+    const handleEnded = () => {
+      setPlayingSrc(null);
+      window.__musicPlayer?.resume(owner);
+    };
+
+    audio.addEventListener("error", handleError);
+    audio.addEventListener("play", handlePlay);
+    audio.addEventListener("pause", handlePause);
+    audio.addEventListener("ended", handleEnded);
+    audio.play().catch(() => {
+      setPlayingSrc((prev) => (prev === src ? null : prev));
+      if (audio.error) {
+        setErrorSrc(src);
+        window.__musicPlayer?.resume(owner);
+      }
+    });
+
     return () => {
+      audio.removeEventListener("error", handleError);
+      audio.removeEventListener("play", handlePlay);
+      audio.removeEventListener("pause", handlePause);
+      audio.removeEventListener("ended", handleEnded);
       audio.pause();
       audio.src = "";
-      window.__musicPlayer?.resume();
+      ref.current = null;
+      window.__musicPlayer?.resume(owner);
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [src]);
+  }, [src, owner]);
 
   useEffect(() => {
     if (ref.current) ref.current.volume = muted ? 0 : vol;
   }, [vol, muted]);
 
-  const toggle = useCallback(() => {
-    if (!ref.current) return;
-    if (playing) { ref.current.pause(); setPlaying(false); }
-    else { ref.current.play().then(() => setPlaying(true)).catch(() => {}); }
-  }, [playing]);
+  const playing = playingSrc === src;
+  const audioError = errorSrc === src;
 
-  return { playing, toggle, muted, setMuted, vol, setVol };
+  const toggle = useCallback(() => {
+    const audio = ref.current;
+    if (!audio) return;
+    if (playing) {
+      audio.pause();
+      setPlayingSrc(null);
+    } else {
+      window.__musicPlayer?.pause(owner);
+      audio.play().catch(() => {
+        setPlayingSrc(null);
+        if (audio.error) setErrorSrc(src);
+      });
+    }
+  }, [playing, src, owner]);
+
+  return { playing, audioError, toggle, muted, setMuted, vol, setVol };
 }
 
 /* ════════════════════════════════════════════════════════
@@ -297,20 +339,27 @@ function StoryScreen({ sceneId, onBack }: { sceneId: SceneId; onBack: () => void
   const typingRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const current   = beats[beat];
   const particles = useParticles(current.effect);
-  const { playing, toggle, muted, setMuted, vol, setVol } = useSceneAudio(MUSIC[sceneId]);
+  const tracks = SCENE_TRACKS[sceneId];
+  const [trackIdx, setTrackIdx] = useState(0);
+  const track = tracks[trackIdx] ?? tracks[0];
+  const { playing, audioError, toggle, muted, setMuted, vol, setVol } = useSceneAudio(track.src);
   const isLast = beat === beats.length - 1;
 
-  /* Typewriter */
+  /* Typewriter (grapheme-safe for Hindi Devanagari & emojis) */
   useEffect(() => {
     if (typingRef.current) clearInterval(typingRef.current);
     setText("");
     setTyping(true);
     let i = 0;
     const t = current.dialog;
+    const chars =
+      typeof Intl !== "undefined" && "Segmenter" in Intl
+        ? Array.from(new Intl.Segmenter("hi", { granularity: "grapheme" }).segment(t), (s) => s.segment)
+        : Array.from(t);
     typingRef.current = setInterval(() => {
       i++;
-      setText(t.slice(0, i));
-      if (i >= t.length) { clearInterval(typingRef.current!); setTyping(false); }
+      setText(chars.slice(0, i).join(""));
+      if (i >= chars.length) { clearInterval(typingRef.current!); setTyping(false); }
     }, 30);
     return () => { if (typingRef.current) clearInterval(typingRef.current); };
   }, [beat, current.dialog]);
@@ -446,7 +495,30 @@ function StoryScreen({ sceneId, onBack }: { sceneId: SceneId; onBack: () => void
                 style={{ animationDelay:`${d}s` }}/>
             ))}
           </div>
-          <span className={styles.musicTitle}>{MUSIC_TITLES[sceneId]}</span>
+          {tracks.length > 1 ? (
+            <div className={styles.musicSwitchGroup} role="group" aria-label="Choose scene song">
+              {tracks.map((option, idx) => (
+                <button
+                  key={option.src}
+                  type="button"
+                  className={`${styles.musicSwitchBtn} ${idx === trackIdx ? styles.musicSwitchActive : ""}`}
+                  onClick={() => setTrackIdx(idx)}
+                  aria-pressed={idx === trackIdx}
+                >
+                  {option.shortLabel}
+                </button>
+              ))}
+            </div>
+          ) : (
+            <span className={styles.musicTitle}>
+              {audioError ? `⚠️ Add public${track.src}` : track.title}
+            </span>
+          )}
+          {tracks.length > 1 && audioError && (
+            <span className={styles.musicTitle} title={`Add public${track.src}`}>
+              ⚠️ Missing MP3
+            </span>
+          )}
           <button className={styles.musicMuteBtn} onClick={() => setMuted(m => !m)} aria-label={muted?"Unmute":"Mute"}>
             {muted ? "🔇" : "🔊"}
           </button>
@@ -495,7 +567,7 @@ function StoryScreen({ sceneId, onBack }: { sceneId: SceneId; onBack: () => void
                     animate={{ scale:1, opacity:1 }}
                     transition={{ delay:0.08 }}
                     className={`${styles.speakerBadge} ${current.speaker==="boy" ? styles.speakerBoy : styles.speakerGirl}`}>
-                    {current.speaker === "boy" ? "Roopendra 💙" : "Mouni 💕"}
+                    {current.speaker === "boy" ? "Harsh 💙" : "Astha 💕"}
                   </motion.div>
                 )}
 
@@ -558,6 +630,7 @@ function StoryScreen({ sceneId, onBack }: { sceneId: SceneId; onBack: () => void
    ROOT EXPORT
    ════════════════════════════════════════════════════════ */
 export default function BreakTimeExperience() {
+  const router = useRouter();
   const searchParams = useSearchParams();
   const [activeScene, setActiveScene] = useState<SceneId | null>(null);
   const [visited, setVisited] = useState<Set<SceneId>>(new Set());
@@ -568,6 +641,8 @@ export default function BreakTimeExperience() {
     if (p && valid.includes(p as SceneId)) {
       setActiveScene(p as SceneId);
       setVisited(v => new Set([...v, p as SceneId]));
+    } else {
+      setActiveScene(null);
     }
   }, [searchParams]);
 
@@ -576,8 +651,13 @@ export default function BreakTimeExperience() {
     setVisited(v => new Set([...v, id]));
   }, []);
 
-  const goBack = useCallback(() => setActiveScene(null), []);
+  const goBack = useCallback(() => {
+    setActiveScene(null);
+    if (searchParams.get("scene")) {
+      router.replace("/break-time", { scroll: false });
+    }
+  }, [router, searchParams]);
 
-  if (activeScene) return <StoryScreen sceneId={activeScene} onBack={goBack}/>;
+  if (activeScene) return <StoryScreen key={activeScene} sceneId={activeScene} onBack={goBack}/>;
   return <SelectScreen onSelect={selectScene} visited={visited}/>;
 }

@@ -117,7 +117,7 @@ export default function DateVoucherCard({
     setScratched(true);
 
     try {
-      const payload = `🎟️ Mouni claimed a Date Pass: ${voucher.emoji} ${voucher.title}${
+      const payload = `🎟️ Astha claimed a Date Pass: ${voucher.emoji} ${voucher.title}${
         detailNote ? ` (${detailNote})` : ""
       }`;
       await fetch("/api/memories", {
@@ -210,7 +210,7 @@ export default function DateVoucherCard({
             </button>
           ) : (
             <div className={styles.claimedBanner}>
-              ✅ Date Pass Claimed &amp; Sent to Roopendra! 💌
+              ✅ Date Pass Claimed &amp; Sent to Harsh! 💌
             </div>
           )}
 

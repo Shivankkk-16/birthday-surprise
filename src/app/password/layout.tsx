@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { passwordConfig } from "@/config/passwordConfig";
 
 export const metadata: Metadata = {
-  title: "A Little Surprise For You 💌",
-  description: "Enter the secret password to unlock your surprise.",
+  title: passwordConfig.pageTitle,
+  description: passwordConfig.pageDescription,
 };
 
 export default function PasswordLayout({

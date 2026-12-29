@@ -5,9 +5,7 @@ import styles from "./break-time.module.css";
 
 /* Preload music files so they start instantly */
 const MUSIC_FILES = [
-  "/music/temple-date.mp3",
-  "/music/pani-puri-date.mp3",
-  "/music/terrace-night.mp3",
+  "/music/aaj-se-teri.mpeg",
 ];
 
 export default function BreakTimePage() {

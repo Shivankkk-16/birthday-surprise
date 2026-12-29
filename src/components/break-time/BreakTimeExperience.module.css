@@ -315,6 +315,33 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.musicSwitchGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.musicSwitchBtn {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(249,123,184,0.28);
+  border-radius: 999px;
+  color: rgba(255,255,255,0.78);
+  font-family: var(--font-baloo), sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.14rem 0.5rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.musicSwitchBtn:hover {
+  background: rgba(249,123,184,0.22);
+  color: white;
+}
+.musicSwitchActive {
+  background: linear-gradient(135deg, #f97bb8, #e91e78);
+  border-color: rgba(255,255,255,0.45);
+  color: white;
+}
 .musicSlider {
   width: 70px;
   accent-color: #e91e78;
@@ -461,5 +488,12 @@
 }
 @media (max-width: 400px) {
   .storyChar { width: 80vw; }
-  .musicBar { display: none; }
+  .musicBar {
+    right: 0.45rem;
+    bottom: 182px;
+    padding: 0.34rem 0.65rem;
+    gap: 0.32rem;
+    max-width: calc(100vw - 0.9rem);
+  }
+  .musicSlider { display: none; }
 }

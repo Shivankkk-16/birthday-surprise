@@ -4,22 +4,12 @@ import { useState, useRef, useCallback } from "react";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
 import { useRouter } from "next/navigation";
 import LockIllustration from "@/components/ui/LockIllustration";
+import { passwordConfig } from "@/config/passwordConfig";
 import styles from "./PasswordCard.module.css";
 
 /* ── Constants ──────────────────────────────────────────── */
-// Set your secret password here (or load from env)
-const SECRET_PASSWORD = process.env.NEXT_PUBLIC_SECRET_PASSWORD ?? "iloveyou";
-
-const WRONG_MESSAGES = [
-  "Nope 😝",
-  "Try again ❤️",
-  "Not quite! 🙈",
-  "Hmm, wrong one 💭",
-  "So close... maybe? 😂",
-  "Nice try, cutie 😜",
-  "Keep guessing 💕",
-  "That's not it 🌸",
-];
+// Accepted password (kept separate from the editable display text config)
+const SECRET_PASSWORD = "31/12/2009";
 
 /* ── Animation variants ─────────────────────────────────── */
 const cardVariant: Variants = {
@@ -82,12 +72,15 @@ export default function PasswordCard() {
       // Simulate a tiny async check (feels more intentional)
       await new Promise((r) => setTimeout(r, 800));
 
-      if (value.trim().toLowerCase() === SECRET_PASSWORD.toLowerCase()) {
+      if (value.trim() === SECRET_PASSWORD) {
         setStatus("success");
         // Navigate after success animation
         setTimeout(() => router.push("/surprise"), 1400);
       } else {
-        const msg = WRONG_MESSAGES[Math.floor(Math.random() * WRONG_MESSAGES.length)];
+        const msg =
+          passwordConfig.errorMessages[
+            Math.floor(Math.random() * passwordConfig.errorMessages.length)
+          ];
         setWrongMsg(msg);
         setStatus("wrong");
         setShakeKey((k) => k + 1);
@@ -155,7 +148,7 @@ export default function PasswordCard() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.5 }}
             >
-              A little surprise for you&nbsp;💌
+              {passwordConfig.heading}
             </motion.h1>
 
             {/* Subtitle */}
@@ -165,7 +158,7 @@ export default function PasswordCard() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.45, duration: 0.5 }}
             >
-              Enter the secret password
+              {passwordConfig.subtitle}
             </motion.p>
 
             {/* Form */}
@@ -188,11 +181,11 @@ export default function PasswordCard() {
                     setValue(e.target.value);
                     if (status === "wrong") setStatus("idle");
                   }}
-                  placeholder="Enter password"
+                  placeholder={passwordConfig.inputPlaceholder}
                   className={`${styles.input} ${isWrong ? styles.inputWrong : ""} ${isSuccess ? styles.inputSuccess : ""}`}
                   disabled={isLoading || isSuccess}
                   autoComplete="off"
-                  aria-label="Password input"
+                  aria-label={passwordConfig.inputAriaLabel}
                   aria-describedby={isWrong ? "wrong-message" : undefined}
                 />
               </div>
@@ -225,7 +218,7 @@ export default function PasswordCard() {
                 whileTap={!isLoading && !isSuccess ? { scale: 0.97 } : {}}
                 onClick={addRipple}
                 disabled={isLoading || isSuccess}
-                aria-label="Check password"
+                aria-label={passwordConfig.buttonAriaLabel}
               >
                 {/* Ripples */}
                 {ripples.map((r) => (
@@ -251,7 +244,7 @@ export default function PasswordCard() {
                       exit={{ opacity: 0 }}
                     >
                       <span className={styles.spinner} aria-hidden="true" />
-                      <span>Checking...</span>
+                      <span>{passwordConfig.loadingButtonLabel}</span>
                     </motion.span>
                   ) : isSuccess ? (
                     <motion.span
@@ -262,7 +255,7 @@ export default function PasswordCard() {
                       exit={{ opacity: 0 }}
                     >
                       <span>✓</span>
-                      <span>Opening...</span>
+                      <span>{passwordConfig.successButtonLabel}</span>
                     </motion.span>
                   ) : (
                     <motion.span
@@ -272,8 +265,8 @@ export default function PasswordCard() {
                       animate={{ opacity: 1 }}
                       exit={{ opacity: 0 }}
                     >
-                      <span>💕</span>
-                      <span>Unlock</span>
+                      <span>{passwordConfig.buttonIcon}</span>
+                      <span>{passwordConfig.buttonLabel}</span>
                     </motion.span>
                   )}
                 </AnimatePresence>
@@ -287,7 +280,7 @@ export default function PasswordCard() {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.8 }}
             >
-              psst… it&apos;s something I always say 🤫
+              {passwordConfig.hint}
             </motion.p>
 
             {/* Romantic floating notes */}
@@ -333,7 +326,7 @@ export default function PasswordCard() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
             >
-              You got it! 🎉
+              {passwordConfig.successHeading}
             </motion.h2>
             <motion.p
               className={styles.successSubtitle}
@@ -341,7 +334,7 @@ export default function PasswordCard() {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.5 }}
             >
-              Opening your surprise...&nbsp;💕
+              {passwordConfig.successSubtitle}
             </motion.p>
             <motion.div
               className={styles.successDots}

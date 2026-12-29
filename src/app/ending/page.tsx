@@ -26,13 +26,13 @@ async function fireEnding() {
    Gallery data (real photos)
 ══════════════════════════════════════════════════ */
 const PHOTO_FILES = [
-  { src: "/photos/file_0000000022a071faa1310622e4732cd2.png", caption: "Our first chapter 💕",   filename: "photo1.png" },
-  { src: "/photos/ChatGPT Image Aug 29, 2026, 11_06_34 PM.png", caption: "You & me 🌸",         filename: "photo2.png" },
-  { src: "/photos/IMG_20260301_140042.jpg",                    caption: "Shopping dates 🛍️",   filename: "photo3.jpg" },
-  { src: "/photos/IMG_20260301_140056.jpg",                    caption: "Together always ❤️", filename: "photo4.jpg" },
-  { src: "/photos/IMG_20260307_204136.jpg",                    caption: "Night vibes ✨",       filename: "photo5.jpg" },
-  { src: "/photos/SAVE_20260311_174458.jpg",                   caption: "Stuck in your eyes 👁️", filename: "photo6.jpg" },
-  { src: "/photos/nothing.jpg",                               caption: "Beautiful you 🌺",    filename: "photo7.jpg" },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 4.50.35 PM.jpeg", caption: "Our first chapter 💕",   filename: "photo1.jpeg" },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 4.50.38 PM.jpeg", caption: "You & me 🌸",         filename: "photo2.jpeg" },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 2.33.38 AM.jpeg", caption: "Shopping dates 🛍️",   filename: "photo3.jpeg" },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 4.50.38 PM.jpeg", caption: "Together always ❤️", filename: "photo4.jpeg" },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 4.50.35 PM.jpeg", caption: "Night vibes ✨",       filename: "photo5.jpeg" },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 2.33.38 AM.jpeg", caption: "Stuck in your eyes 👁️", filename: "photo6.jpeg" },
+  { src: "/photos/WhatsApp Image 2026-12-25 at 2.33.38 AM.jpeg", caption: "Beautiful you 🌺",    filename: "photo7.jpeg" },
 ];
 
 /* ══════════════════════════════════════════════════
@@ -119,8 +119,9 @@ I don't know where we'll end up or what happens next. I just wanted to tell you 
 
 Always be happy, Mouni. ❤️</div>
   <div class="signature">
-    <span class="yours">Yours</span>
-    <span class="name">Roopendra</span>
+    <span class="name">Just for you, Astha</span>
+    <span class="yours">Yours,</span>
+    <span class="name">Harsh</span>
   </div>
 </div>
 </body></html>`;
@@ -318,7 +319,7 @@ export default function EndingPage() {
             &ldquo;Mana madhya em jarigina, manam kalisi spend chesina aa small moments naaku
             eppudu special gaane untayi. Nuvvu naa little Delulu laane untav ❤️&rdquo;
           </p>
-          <span className={styles.closingFrom}>— Roopendra 💙</span>
+          <span className={styles.closingFrom}>— Harsh 💙</span>
         </motion.div>
 
         {/* ── Action buttons ── */}
@@ -339,7 +340,7 @@ export default function EndingPage() {
             📤&nbsp;Share
           </motion.button>
 
-          {/* Gaali Vaaluga Song */}
+          {/* Samjhawan Song */}
           <motion.button className={styles.secondaryBtn}
             onClick={() => router.push("/song")}
             whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.96 }}

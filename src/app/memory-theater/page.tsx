@@ -16,10 +16,7 @@ import styles from "./memory-theater.module.css";
    Config
 ══════════════════════════════════════════════════ */
 const VIDEOS = [
-  "/videos/Video1.mp4",
-  "/videos/Video2.mp4",
-  "/videos/Video3.mp4",
-  "/videos/Video4.mp4",
+  "/videos/video1.mp4",
 ] as const;
 
 const TOTAL = VIDEOS.length;
@@ -103,15 +100,7 @@ export default function MemoryTheaterPage() {
   const nextVideoRef = useRef<HTMLVideoElement>(null); // hidden preload element
   const transitioning = useRef(false);
 
-  /* ── Pause background music on mount, resume on unmount ── */
-  useEffect(() => {
-    // Small delay to ensure MusicPlayer has registered its API
-    const t = setTimeout(() => { window.__musicPlayer?.pause(); }, 300);
-    return () => {
-      clearTimeout(t);
-      window.__musicPlayer?.resume();
-    };
-  }, []);
+  /* ── Keep background music (Gulabi) playing throughout Memory Theater ── */
 
   /* ── Preload next video ── */
   useEffect(() => {
@@ -163,7 +152,6 @@ export default function MemoryTheaterPage() {
             transitioning.current = false;
             setShowDone(true);
             fireTheaterConfetti();
-            window.__musicPlayer?.resume();
             setTimeout(() => router.push("/gallery"), 4000);
             return prev;
           }
@@ -320,12 +308,12 @@ export default function MemoryTheaterPage() {
               aria-label={playing ? "Pause video" : "Play video"}
               title={playing ? "Pause" : "Play"}
             >
-              {/* Hidden preloader for next video */}
-              {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
-              <video ref={nextVideoRef} style={{ display: "none" }} preload="auto" />
+              {/* Hidden preloader for next video (only when multiple videos exist) */}
+              {TOTAL > 1 && (
+                <video ref={nextVideoRef} style={{ display: "none" }} preload="auto" />
+              )}
 
               {/* Main video */}
-              {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
               <video
                 ref={videoRef}
                 key={currentIdx}
